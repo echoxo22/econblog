@@ -1,0 +1,28 @@
+project:
+  type: website
+
+website:
+  title: "Macro & Geopolitics"
+  site-url: https://echoxo22.github.io/econblog
+  navbar:
+    right:
+      - about.qmd
+      - text: "Substack"
+        href: https://yourname.substack.com
+      - icon: github
+        href: https://github.com/echoxo22
+  page-footer:
+    left: "© 2026 Ritvik Singh Rawat"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme:
+      - litera
+      - custom.scss
+    toc: true
+    code-fold: true
+    code-summary: "Show Python code"
+
+execute:
+  freeze: auto

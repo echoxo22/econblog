@@ -1,0 +1,213 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap');
+
+// Anthropic-inspired warm editorial palette
+$body-bg: #FAF9F5;
+$body-color: #141413;
+$link-color: #C45C3E;
+$link-hover-color: #9E4228;
+$primary: #C45C3E;
+
+// Seamless parchment navbar
+$navbar-bg: #FAF9F5;
+$navbar-fg: #141413;
+$navbar-hl: #C45C3E;
+
+// Code & surface tokens
+$code-bg: #F0EEE6;
+$code-color: #8C3B24;
+$border-color: #E3E0D6;
+$toc-color: #5E5D59;
+$toc-active-border: #C45C3E;
+
+// Typography
+$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-monospace: 'IBM Plex Mono', monospace;
+$headings-font-family: 'Newsreader', Georgia, serif;
+$headings-font-weight: 500;
+$headings-color: #141413;
+$font-size-root: 16px;
+
+/*-- scss:rules --*/
+
+// Crisp editorial navbar with hairline divider
+.navbar {
+  border-bottom: 1px solid #E3E0D6;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.navbar-title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 500;
+  font-size: 1.25rem;
+  letter-spacing: -0.015em;
+  color: #141413 !important;
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #5E5D59 !important;
+  transition: color 0.15s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #141413 !important;
+}
+
+// Replace default banner with a warm stone editorial masthead
+.quarto-title-banner {
+  background-color: #F4F2EA !important;
+  color: #141413 !important;
+  border-bottom: 1px solid #E3E0D6;
+  padding-top: 3.2rem;
+  padding-bottom: 2.8rem;
+  margin-bottom: 2.5rem;
+}
+
+.quarto-title-banner .title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 2.75rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: #141413 !important;
+}
+
+.quarto-title-banner .subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem;
+  color: #5E5D59 !important;
+  margin-top: 0.75rem;
+  max-width: 60ch;
+}
+
+// Long-form essay typography (serif prose, generous rhythm)
+main.content p,
+main.content li {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.72;
+  color: #1F1F1D;
+}
+
+main.content h2 {
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+  margin-top: 2.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid #E3E0D6;
+}
+
+main.content h3 {
+  font-size: 1.35rem;
+  margin-top: 2rem;
+}
+
+// Academic blockquotes
+blockquote {
+  border-left: 3px solid #C45C3E;
+  background-color: #F4F2EA;
+  padding: 1rem 1.4rem;
+  margin: 1.75rem 0;
+  border-radius: 0 6px 6px 0;
+  color: #3D3C39;
+  font-style: italic;
+}
+
+// Homepage post feed styling
+.quarto-post {
+  border-bottom: 1px solid #E3E0D6 !important;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+.quarto-post .listing-title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: #141413;
+}
+
+.quarto-post .listing-title:hover {
+  color: #C45C3E;
+}
+
+.quarto-post .listing-description {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.94rem;
+  color: #5E5D59;
+  line-height: 1.55;
+}
+
+.quarto-post .listing-date,
+.quarto-post .listing-author {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  color: #7A7872;
+}
+
+.quarto-post .thumbnail-image {
+  border-radius: 6px;
+  border: 1px solid #E3E0D6;
+}
+
+// Subtle warm-stone category pills
+.listing-category,
+.quarto-category {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background-color: #F0EEE6 !important;
+  color: #5E5D59 !important;
+  border: 1px solid #E3E0D6 !important;
+  border-radius: 4px !important;
+  padding: 0.18rem 0.5rem !important;
+}
+
+// Clean Python code blocks & fold buttons
+div.sourceCode {
+  background-color: #F0EEE6 !important;
+  border: 1px solid #E3E0D6 !important;
+  border-radius: 6px !important;
+}
+
+details.code-fold > summary {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  color: #5E5D59;
+}
+
+// Refined sidebar categories
+.quarto-listing-category-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7A7872;
+}
+
+.quarto-listing-category .category {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88rem;
+  color: #5E5D59;
+}
+
+.quarto-listing-category .category.active {
+  color: #C45C3E;
+  font-weight: 600;
+}
+
+// Minimalist footer
+.nav-footer {
+  border-top: 1px solid #E3E0D6;
+  background-color: #FAF9F5;
+  color: #7A7872;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.84rem;
+}
