@@ -86,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-author','listing-subtitle','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-subtitle","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -192,7 +192,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="YW5hbHlzaXM=">analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29kZQ==">code <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmV3cw==">news <span class="quarto-category-count">(2)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="YW5hbHlzaXM=">analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29kZQ==">code <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmV3cw==">news <span class="quarto-category-count">(2)</span></div><div class="category" data-category="cG9saWN5">policy <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGFyaWZmcw==">tariffs <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dHJhZGU=">trade <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VVMtZWNvbm9teQ==">US-economy <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
 
@@ -206,7 +206,48 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="bmV3cyUyQ2NvZGUlMkNhbmFseXNpcw==" data-listing-date-sort="1796754600000" data-listing-file-modified-sort="1796829230917" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="7">
+<div class="quarto-post image-right" data-index="0" data-categories="dHJhZGUlMkNVUy1lY29ub215JTJDcG9saWN5JTJDdGFyaWZmcw==" data-listing-date-sort="1796841000000" data-listing-file-modified-sort="1796930973766" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="602">
+<div class="thumbnail"><a href="./posts/us-steel-tariffs/index.html" class="no-external-icon">
+
+<p class="card-img-top"><img loading='lazy' src="posts/us-steel-tariffs/index_files/figure-html/fig-tariff-gap-output-1.png"  class="thumbnail-image card-img"/></p>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/us-steel-tariffs/index.html" class="no-external-icon">Do 50% Tariffs Actually Bring Factories Home?</a>
+</h3>
+<div class="listing-subtitle">
+<a href="./posts/us-steel-tariffs/index.html" class="no-external-icon">What the 2025–2026 US steel and aluminium duties reveal about supply bottlenecks and downstream costs</a>
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('dHJhZGU='); return false;">trade</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VVMtZWNvbm9teQ=='); return false;">US-economy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cG9saWN5'); return false;">policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('dGFyaWZmcw=='); return false;">tariffs</div>
+
+</div>
+<div class="listing-description">
+<a href="./posts/us-steel-tariffs/index.html" class="no-external-icon">
+On the 4th of June, 2025, the US doubled its Section 232<sup>1</sup> tariffs on imported steel and aluminium from 25% to 50% (with the sole exception being the UK, which remained at…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/us-steel-tariffs/index.html" class="no-external-icon">
+<div class="listing-date">
+Dec 10, 2026
+</div>
+<div class="listing-author">
+Ritvik Singh Rawat
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="bmV3cyUyQ2NvZGUlMkNhbmFseXNpcw==" data-listing-date-sort="1796754600000" data-listing-file-modified-sort="1796829230917" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="7">
 <div class="thumbnail"><a href="./posts/post-with-code/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/post-with-code/image.jpg" class="thumbnail-image">
@@ -242,7 +283,7 @@ Harlow Malloc
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="bmV3cw==" data-listing-date-sort="1796495400000" data-listing-file-modified-sort="1796829230917" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
+<div class="quarto-post image-right" data-index="2" data-categories="bmV3cw==" data-listing-date-sort="1796495400000" data-listing-file-modified-sort="1796829230917" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
 <div class="thumbnail"><a href="./posts/welcome/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts/welcome/thumbnail.jpg"  class="thumbnail-image card-img"/></p>

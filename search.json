@@ -21,10 +21,45 @@
     "text": "This is a post with executable code."
   },
   {
+    "objectID": "posts/us-steel-tariffs/index.html",
+    "href": "posts/us-steel-tariffs/index.html",
+    "title": "Do 50% Tariffs Actually Bring Factories Home?",
+    "section": "",
+    "text": "On the 4th of June, 2025, the US doubled its Section 2321 tariffs on imported steel and aluminium from 25% to 50% (with the sole exception being the UK, which remained at 25%). This was framed as a push to revive domestic heavy manufacturing and cut foreign reliance on crucial metals.\nThe justification for this move was that higher import costs may incentivise domestic producers to ramp up output, creating domestic jobs and reducing the trade deficit, which, at the time of the announcement, was $60.2 billion2.\nProclamation 11021 (April 2026) overhauled Section 232 tariffs on imported steel, aluminium, copper, and their derivatives, citing national security concerns3. The administration argued that these tariffs would protect domestic industries and encourage local production.\nThe most common rhetoric seen in protectionist economic policy is that the imposition of tariffs on imports in any sector will lead to a surge in domestic production. America assumed a smooth one-for-one swap - you block foreign metal imports, and American furnaces step in to fill the gap left.\nThe core question is this: when trade barriers block foreign metal imports, does domestic production actually fill the hole, or do American buyers just pay more? Data over 12-18 months points heavily towards the latter."
+  },
+  {
+    "objectID": "posts/us-steel-tariffs/index.html#political-rhetoric-and-what-really-happened",
+    "href": "posts/us-steel-tariffs/index.html#political-rhetoric-and-what-really-happened",
+    "title": "Do 50% Tariffs Actually Bring Factories Home?",
+    "section": "",
+    "text": "On the 4th of June, 2025, the US doubled its Section 2321 tariffs on imported steel and aluminium from 25% to 50% (with the sole exception being the UK, which remained at 25%). This was framed as a push to revive domestic heavy manufacturing and cut foreign reliance on crucial metals.\nThe justification for this move was that higher import costs may incentivise domestic producers to ramp up output, creating domestic jobs and reducing the trade deficit, which, at the time of the announcement, was $60.2 billion2.\nProclamation 11021 (April 2026) overhauled Section 232 tariffs on imported steel, aluminium, copper, and their derivatives, citing national security concerns3. The administration argued that these tariffs would protect domestic industries and encourage local production.\nThe most common rhetoric seen in protectionist economic policy is that the imposition of tariffs on imports in any sector will lead to a surge in domestic production. America assumed a smooth one-for-one swap - you block foreign metal imports, and American furnaces step in to fill the gap left.\nThe core question is this: when trade barriers block foreign metal imports, does domestic production actually fill the hole, or do American buyers just pay more? Data over 12-18 months points heavily towards the latter."
+  },
+  {
+    "objectID": "posts/us-steel-tariffs/index.html#imports-fell-but-factories-barely-budged",
+    "href": "posts/us-steel-tariffs/index.html#imports-fell-but-factories-barely-budged",
+    "title": "Do 50% Tariffs Actually Bring Factories Home?",
+    "section": "2. Imports Fell, But Factories Barely Budged",
+    "text": "2. Imports Fell, But Factories Barely Budged\nData from the Atlantic Council (December 2026) suggests that this policy did not yield the expected results. While steel imports fell by 24% in the year following the tariff hike, domestic steel production only increased by a modest 7%. Similarly, aluminium imports dipped by 9%, yet US production remained flat.\n\n\nShow Python code\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Palette matching custom.scss\nBG = \"#FAF9F5\"\nINK = \"#141413\"\nMUTED = \"#5E5D59\"\nACCENT = \"#C45C3E\"\nSLATE = \"#3D5A6C\"\nGRID = \"#E3E0D6\"\n\nmetals = [\"Steel\\n(Jun 2025 – Jul 2026)\", \"Aluminium\\n(First Year Post-Tariff)\"]\nimports_change = [-24, -9]\noutput_change = [7, 0]\n\nx = np.arange(len(metals))\nwidth = 0.32\n\nfig, ax = plt.subplots(figsize=(7.5, 4.4), dpi=150)\nfig.patch.set_facecolor(BG)\nax.set_facecolor(BG)\n\nbars1 = ax.bar(x - width/2, imports_change, width, label=\"US Imports (%)\", color=ACCENT, zorder=3)\nbars2 = ax.bar(x + width/2, output_change, width, label=\"US Domestic Output (%)\", color=SLATE, zorder=3)\n\n# Zero baseline and subtle grid\nax.axhline(0, color=INK, linewidth=1.0, zorder=4)\nax.yaxis.grid(True, linestyle=\"--\", alpha=0.8, color=GRID, zorder=0)\nax.set_ylim(-30, 14)\n\n# Direct data labels\nfor bar in bars1:\n    h = bar.get_height()\n    ax.text(bar.get_x() + bar.get_width()/2, h - 1.3, f\"{h}%\",\n            ha=\"center\", va=\"top\", fontsize=10, fontweight=\"bold\", color=ACCENT)\n\nfor bar in bars2:\n    h = bar.get_height()\n    label = f\"+{h}%\" if h &gt; 0 else \"0% (Flat)\"\n    ax.text(bar.get_x() + bar.get_width()/2, h + 1.0, label,\n            ha=\"center\", va=\"bottom\", fontsize=10, fontweight=\"bold\", color=SLATE)\n\n# Clean typography and borders\nax.set_xticks(x)\nax.set_xticklabels(metals, fontsize=10.5, color=INK)\nax.set_ylabel(\"Percentage Change (%)\", fontsize=10, color=MUTED)\nax.set_title(\"Walling Off Imports Did Not Trigger a Domestic Surge\",\n             fontsize=13, fontweight=\"bold\", color=INK, pad=18, loc=\"left\")\n\nfor spine in [\"top\", \"right\", \"bottom\"]:\n    ax.spines[spine].set_visible(False)\nax.spines[\"left\"].set_color(GRID)\nax.tick_params(axis=\"both\", colors=MUTED, length=0)\n\nax.legend(frameon=False, loc=\"lower right\", fontsize=9.5, labelcolor=INK)\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigure 1: Change in US monthly imports vs. domestic production following the June 2025 50% Section 232 tariffs. Source: Atlantic Council (December 2026)."
+  },
+  {
+    "objectID": "posts/us-steel-tariffs/index.html#why-supply-cannot-flip-overnight",
+    "href": "posts/us-steel-tariffs/index.html#why-supply-cannot-flip-overnight",
+    "title": "Do 50% Tariffs Actually Bring Factories Home?",
+    "section": "3. Why Supply Cannot Flip Overnight",
+    "text": "3. Why Supply Cannot Flip Overnight\n&lt;!– Aim for ~250 words. Use two simple textbook concepts to explain the chart: 1. Price elasticity of supply: domestic steel and aluminium producers cannot ramp up production quickly due to capacity constraints, labor shortages, and raw material availability."
+  },
+  {
+    "objectID": "posts/us-steel-tariffs/index.html#footnotes",
+    "href": "posts/us-steel-tariffs/index.html#footnotes",
+    "title": "Do 50% Tariffs Actually Bring Factories Home?",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nSection 232 refers to U.S. national security tariffs under the Trade Expansion Act of 1962, which allows the president to impose tariffs on imports that may threaten national security.↩︎\nSource:U.S. Bureau of Economic Analysis↩︎\nIt shifted covered derivative metal products onto a full customs value tariff base (50% on primary metals, 25% on most derivatives), rather than taxing metal content alone.↩︎"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Macro & Geopolitics",
     "section": "",
-    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nDec 9, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+    "text": "Do 50% Tariffs Actually Bring Factories Home?\n\n\nWhat the 2025–2026 US steel and aluminium duties reveal about supply bottlenecks and downstream costs\n\n\n\ntrade\n\nUS-economy\n\npolicy\n\ntariffs\n\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\nRitvik Singh Rawat\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nDec 9, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
   }
 ]
