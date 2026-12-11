@@ -9,21 +9,28 @@ jupyter: python3
 
 ## 1. Political Rhetoric and What Really Happened
 
+On the 4th of June, 2025, the US doubled its Section 232[^1] tariffs on imported steel and aluminium from 25% to 50% (with the sole exception being the UK, which remained at 25%). This was framed as a push to revive domestic heavy manufacturing and cut foreign reliance on crucial metals.
 
-On the 4th of June, 2025, the US doubled its Section 232^[Section 232 refers to U.S. national security tariffs under the Trade Expansion Act of 1962, which allows the president to impose tariffs on imports that may threaten national security.] tariffs on imported steel and aluminium from 25% to 50% (with the sole exception being the UK, which remained at 25%). This was framed as a push to revive domestic heavy manufacturing and cut foreign reliance on crucial metals. 
+[^1]: Section 232 refers to U.S. national security tariffs under the Trade Expansion Act of 1962, which allows the president to impose tariffs on imports that may threaten national security.
 
-The justification for this move was that higher import costs may incentivise domestic producers to ramp up output, creating domestic jobs and reducing the trade deficit, which, at the time of the announcement, was $60.2 billion^[Source:[U.S. Bureau of Economic Analysis](https://www.bea.gov/news/2025/us-international-trade-goods-and-services-june-2025)].
+The justification for this move was that higher import costs may incentivise domestic producers to ramp up output, creating domestic jobs and reducing the trade deficit, which, at the time of the announcement, was \$60.2 billion[^2].
 
-Proclamation 11021 (April 2026) overhauled Section 232 tariffs on imported steel, aluminium, copper, and their derivatives, citing national security concerns^[It shifted covered derivative metal products onto a full customs value tariff base (50% on primary metals, 25% on most derivatives), rather than taxing metal content alone.]. The administration argued that these tariffs would protect domestic industries and encourage local production.
+[^2]: Source:[U.S. Bureau of Economic Analysis](https://www.bea.gov/news/2025/us-international-trade-goods-and-services-june-2025)
 
-The most common rhetoric seen in protectionist economic policy is that the imposition of tariffs on imports in any sector will lead to a surge in domestic production. America assumed a smooth one-for-one swap - you block foreign metal imports, and American furnaces step in to fill the gap left. 
+Proclamation 11021 (April 2026) overhauled Section 232 tariffs on imported steel, aluminium, copper, and their derivatives, citing national security concerns[^3]. The administration argued that these tariffs would protect domestic industries and encourage local production.
+
+[^3]: It shifted covered derivative metal products onto a full customs value tariff base (50% on primary metals, 25% on most derivatives), rather than taxing metal content alone.
+
+The most common rhetoric seen in protectionist economic policy is that the imposition of tariffs on imports in any sector will lead to a surge in domestic production. America assumed a smooth one-for-one swap - you block foreign metal imports, and American furnaces step in to fill the gap left.
 
 The core question is this: when trade barriers block foreign metal imports, does domestic production actually fill the hole, or do American buyers just pay more? Data over 12-18 months points heavily towards the latter.
-
 
 ## 2. Imports Fell, But Factories Barely Budged
 
 Data from the Atlantic Council (December 2026) suggests that this policy did not yield the expected results. While steel imports fell by 24% in the year following the tariff hike, domestic steel production only increased by a modest 7%. Similarly, aluminium imports dipped by 9%, yet US production remained flat.
+
+This reflects the fact that simply restricting imports without addressing domestic production constraints breaks the law of one price and creats a two-tier global market. While 2026 global LME aluminium forecasts clustered around \$3400-\$3800 per tonne, the US Midwest aluminium premium (the physical delivery surcharge US buyers pay on top of LME) hit a record \$2182 per tonne in early 2026, crossing \$1/lb for the first time. This pushes all-in US aluminium costs above $5340 per tonne forcing American manufacturers to pay roughly 70% more than overseas rivals on the LME alone.
+
 
 
 ```{python}
@@ -91,5 +98,4 @@ plt.show()
 
 ## 3. Why Supply Cannot Flip Overnight
 
-<!-- Aim for ~250 words. Use two simple textbook concepts to explain the chart:
-1. Price elasticity of supply: domestic steel and aluminium producers cannot ramp up production quickly due to capacity constraints, labor shortages, and raw material availability.
+\<!-- Aim for \~250 words. Use two simple textbook concepts to explain the chart: 1. Price elasticity of supply: domestic steel and aluminium producers cannot ramp up production quickly due to capacity constraints, labor shortages, and raw material availability.
