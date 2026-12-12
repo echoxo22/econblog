@@ -27,12 +27,11 @@ The core question is this: when trade barriers block foreign metal imports, does
 
 ## 2. Imports Fell, But Factories Barely Budged
 
-Data from the Atlantic Council (December 2026) suggests that this policy did not yield the expected results. While steel imports fell by 24% in the year following the tariff hike, domestic steel production only increased by a modest 7%. Similarly, aluminium imports dipped by 9%, yet US production remained flat.
+The Atlantic Council published data in December, 2026, which suggests that America's policy did not yield the results they expected. While imports of steel fell by 24% in the year following the hike in tariffs, domestic steel production's growth was modest, staying around 7%. Aluminium production was worse off, with 0 growth despite a 9% drop in imports. 
 
-This reflects the fact that simply restricting imports without addressing domestic production constraints breaks the law of one price and creats a two-tier global market. While 2026 global LME aluminium forecasts clustered around \$3400-\$3800 per tonne, the US Midwest aluminium premium (the physical delivery surcharge US buyers pay on top of LME) hit a record \$2182 per tonne in early 2026, crossing \$1/lb for the first time. This pushes all-in US aluminium costs above $5340 per tonne forcing American manufacturers to pay roughly 70% more than overseas rivals on the LME alone.
+This indicates the fact that mere restrictions on imports without addressing domestic production constraints breaks the law of one price and creates a two-tier global market. 2026 global LME aluminium forecasts were around $3,400 to $3,800 per tonne. Meanwhile, the US midwest aluminium premium^[the physical delivery surcharge US buyers pay on top of LME] hit a record of $2,182 per tonne in early 2026, which meant that, for the first time, it crossed $1/lb. All in all, this pushed net US aluminium costs above $5,340 per tonne, forcing American manufacturers to pay roughly 70% more than overseas producers on the LME alone.
 
-
-
+One of the main problems here is that primary smelters and steel mills require billions of dollars in capital, multi-year permitting, and vast amounts of baseload electricity. In the short run, domestic supply is nearly vertical (with a PES of approximately 0)^[PES here refers to Price Elasticity of Supply, which measures how much the quantity supplied of a good or service changes when its market price changes. A PES of 0 indicates that supply is perfectly inelastic, meaning that producers cannot increase output regardless of price changes.], a 50% border tax adjusts almost entirely through increased prices rather than higher quantities of supply. Additionally, domestic mills capture large producer-surplus transfers by pricing up toward the tariff-inflated import ceiling, while US industrial buyers absorb the additional cost. 
 ```{python}
 #| label: fig-tariff-gap
 #| fig-cap: "Change in US monthly imports vs. domestic production following the June 2025 50% Section 232 tariffs. Source: Atlantic Council (December 2026)."
