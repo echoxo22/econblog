@@ -27,7 +27,7 @@ The core question is this: when trade barriers block foreign metal imports, does
 
 ## 2. Imports Fell, But Factories Barely Budged
 
-The Atlantic Council published data in December, 2026, which suggests that America's policy did not yield the results they expected. While imports of steel fell by 24% in the year following the hike in tariffs, domestic steel production's growth was modest, staying around 7%. Aluminium production was worse off, with 0 growth despite a 9% drop in imports. 
+The Atlantic Council published data in December, 2026 (shown in @fig-tariff-gap), which suggests that America's policy did not yield the results they expected. While imports of steel fell by 24% in the year following the hike in tariffs, domestic steel production's growth was modest, staying around 7%. Aluminium production was worse off, with 0 growth despite a 9% drop in imports. 
 
 This indicates the fact that mere restrictions on imports without addressing domestic production constraints breaks the law of one price and creates a two-tier global market. 2026 global LME aluminium forecasts were around $3,400 to $3,800 per tonne. Meanwhile, the US midwest aluminium premium^[the physical delivery surcharge US buyers pay on top of LME] hit a record of $2,182 per tonne in early 2026, which meant that, for the first time, it crossed $1/lb. All in all, this pushed net US aluminium costs above $5,340 per tonne, forcing American manufacturers to pay roughly 70% more than overseas producers on the LME alone.
 
@@ -95,6 +95,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-## 3. Why Supply Cannot Flip Overnight
+## The Downstream Paradox
 
-\<!-- Aim for \~250 words. Use two simple textbook concepts to explain the chart: 1. Price elasticity of supply: domestic steel and aluminium producers cannot ramp up production quickly due to capacity constraints, labor shortages, and raw material availability.
+
+
